@@ -126,7 +126,7 @@
     {
       "name": "qc_html",
       "label": "bases2fastq QC html report",
-      "class": "file",
+      "class": "array:file",
       "patterns": ["*.html"],
       "optional": true
     },
