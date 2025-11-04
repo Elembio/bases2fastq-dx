@@ -83,7 +83,7 @@
     {
       "name": "b2f_log",
       "label": "Bases2Fastq runtime log",
-      "class": "file",
+      "class": "array:file",
       "patterns": ["info/Bases2Fastq.log"]
     },
     {
